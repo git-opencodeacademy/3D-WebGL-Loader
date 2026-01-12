@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle, #050b14, #000);
+  overflow: hidden;
+}
+
+#loader {
+  position: fixed;
+  inset: 0;
+}
+
+canvas {
+  display: block;
+}
+
+.ui {
+  position: absolute;
+  bottom: 60px;
+  width: 100%;
+  text-align: center;
+  color: #00fff0;
+  pointer-events: none;
+}
+
+#percent {
+  font-size: 28px;
+  font-weight: 600;
+  text-shadow: 0 0 20px #00fff0;
+}
+
+#status {
+  margin-top: 8px;
+  font-size: 14px;
+  letter-spacing: 2px;
+  opacity: 0.8;
+}
+
+#app {
+  display: none;
+  height: 100vh;
+  background: #fff;
+  padding: 40px;
+}
